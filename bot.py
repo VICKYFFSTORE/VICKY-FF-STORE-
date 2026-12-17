@@ -37,7 +37,7 @@ from telegram.ext import (
 # 🛑 CORE CONFIGURATION INTERFACES
 # ==========================================
 
-BOT_TOKEN: str = "9244864449:AAF97oFEBE011ZEGzbB4Fv9YC0QGtFG3rmM"
+BOT_TOKEN: str = "9244864449:AAFKPPNGrviSVNqz3m7iJhdNK6k27q2pab4"
 ADMIN_ID: int = 8700582148
 SUPPORT_HANDLE: str = "@Vickyffstore1"
 FEEDBACK_LINK: str = "https://t.me/demonpaymentproof"
