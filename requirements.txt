@@ -2,3 +2,5 @@ Flask
 pyTelegramBotAPI
 aiogram>=3.7,<4
 aiohttp>=3.9,<4
+python-telegram-bot>=20.0,<23.0
+aiohttp>=3.9.0
