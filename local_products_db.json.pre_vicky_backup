@@ -1,0 +1,10 @@
+{
+  "categories": {
+    "ff_id_store": {
+      "name": "FF ID STORE",
+      "active": false,
+      "emoji_id": "",
+      "panels": {}
+    }
+  }
+}

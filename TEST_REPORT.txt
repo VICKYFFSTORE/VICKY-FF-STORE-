@@ -1,0 +1,28 @@
+VICKY FF STORE - VALIDATION REPORT
+==================================
+
+PASS
+- Python syntax compilation: python -m py_compile fff.py
+- AST parse and duplicate function-definition scan
+- JSON parsing: products, users, config
+- Fixed category check: exactly four public categories with the requested emoji IDs
+- No demo products: all four category product collections start empty
+- User database preservation: exact equality against the supplied original ZIP
+- Existing payment configuration preservation: UPI ID, FamPay API key, QR URL,
+  verify URL, API base URL and payment channel values match the original ZIP
+- 8 LEVEL feature marker scan: no matching source marker found
+- Included unit tests: 3 passed
+
+NOT RUN / NOT CLAIMED AS PASS
+- Python package import/runtime test: python-telegram-bot was not installed in the
+  offline build environment; install requirements.txt on the deployment host.
+- Live Telegram callback, permission, source-channel and broadcast tests.
+- Live Satyam balance/order tests: no Satyam key or authorized test PID was supplied.
+- FamPay live/regression transactions: intentionally not triggered; payment code
+  and credentials were preserved rather than changed.
+- Full concurrency/crash-recovery test for real supplier orders.
+
+IMPORTANT
+A supplier timeout is recorded as UNKNOWN and blocks automatic retries. The API
+contract supplied for this project does not document an order-status or provider
+idempotency endpoint, so manual reconciliation is required before retrying.

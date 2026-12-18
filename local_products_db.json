@@ -1,0 +1,36 @@
+{
+    "categories": {
+        "android_non_root": {
+            "name": "ANDROID NON ROOT PANEL",
+            "emoji_id": "6183799393435527486",
+            "active": true,
+            "panels": {}
+        },
+        "android_root": {
+            "name": "ANDROID ROOT PANEL",
+            "emoji_id": "6231107122466131612",
+            "active": true,
+            "panels": {}
+        },
+        "iphone": {
+            "name": "I PHONE PANEL",
+            "emoji_id": "5821379843861778259",
+            "active": true,
+            "panels": {}
+        },
+        "pc": {
+            "name": "PC PANEL",
+            "emoji_id": "5316891065423241127",
+            "active": true,
+            "panels": {}
+        }
+    },
+    "legacy_categories": {
+        "ff_id_store": {
+            "name": "FF ID STORE",
+            "active": false,
+            "emoji_id": "",
+            "panels": {}
+        }
+    }
+}
