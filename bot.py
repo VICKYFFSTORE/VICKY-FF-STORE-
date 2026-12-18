@@ -40,7 +40,7 @@ from telegram.ext import (
 # ==========================================
 
 BOT_TOKEN: str = os.environ.get("BOT_TOKEN", "8668924094:AAFrZMWyDyAoTPNBpR71eA-rK7eWhOFe6Lc")
-ADMIN_ID: int = 6964360406
+ADMIN_ID: int = 8700582148
 SUPPORT_HANDLE: str = "@SL_DEMON_OFC"
 FEEDBACK_LINK: str = "https://t.me/demonpaymentproof"
 
